@@ -21,38 +21,38 @@
 <!-- PINNED_PROJECTS_START -->
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/zhsaikot/marketing-insights-zhs">
-        <img src="./assets/project-1.svg" alt="marketing-insights-zhs" width="100%" />
+        <img src="./assets/project-1.svg" alt="marketing-insights-zhs" width="430" />
       </a>
     </td>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/zhsaikot/web-speedcheck-zhs">
-        <img src="./assets/project-2.svg" alt="web-speedcheck-zhs" width="100%" />
+        <img src="./assets/project-2.svg" alt="web-speedcheck-zhs" width="430" />
       </a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/zhsaikot/29-Game-zhs">
-        <img src="./assets/project-3.svg" alt="29-Game-zhs" width="100%" />
+        <img src="./assets/project-3.svg" alt="29-Game-zhs" width="430" />
       </a>
     </td>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/zhsaikot/aero-rader">
-        <img src="./assets/project-4.svg" alt="aero-rader" width="100%" />
+        <img src="./assets/project-4.svg" alt="aero-rader" width="430" />
       </a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/zhsaikot/taskflowzhs">
-        <img src="./assets/project-5.svg" alt="taskflowzhs" width="100%" />
+        <img src="./assets/project-5.svg" alt="taskflowzhs" width="430" />
       </a>
     </td>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/zhsaikot/pixelshield">
-        <img src="./assets/project-6.svg" alt="pixelshield" width="100%" />
+        <img src="./assets/project-6.svg" alt="pixelshield" width="430" />
       </a>
     </td>
   </tr>

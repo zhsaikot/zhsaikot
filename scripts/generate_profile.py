@@ -652,9 +652,9 @@ def sync_readme_projects(pinned: list[dict[str, Any]]) -> None:
                 idx = i + j + 1
                 repo = pinned[i + j]
                 cells.append(
-                    f'    <td width="50%">\n'
+                    f'    <td width="50%" align="center">\n'
                     f'      <a href="{esc(repo["url"])}">\n'
-                    f'        <img src="./assets/project-{idx}.svg" alt="{esc(repo["name"])}" width="100%" />\n'
+                    f'        <img src="./assets/project-{idx}.svg" alt="{esc(repo["name"])}" width="430" />\n'
                     f'      </a>\n'
                     f'    </td>'
                 )
