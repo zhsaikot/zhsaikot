@@ -12,6 +12,7 @@ import html
 import json
 import math
 import os
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -20,38 +21,23 @@ import requests
 
 USERNAME = os.getenv("GITHUB_USERNAME", "zhsaikot")
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "")
-ASSETS_DIR = Path(__file__).resolve().parent.parent / "assets"
+ROOT_DIR = Path(__file__).resolve().parent.parent
+ASSETS_DIR = ROOT_DIR / "assets"
+README_PATH = ROOT_DIR / "README.md"
 
 DHAKA_TZ = timezone(timedelta(hours=6))
 DHAKA_LAT = 23.8103
 DHAKA_LON = 90.4125
 
-FEATURED_REPOS = [
-    {
-        "name": "marketing-insights-zhs",
-        "fallback_desc": "Omnichannel marketing analytics & client workspace platform consolidating GA4, Google Search...",
-        "fallback_lang": "TypeScript",
-        "palette": ("#102a4c", "#3b82f6", "#60a5fa"),
-    },
-    {
-        "name": "web-speedcheck-zhs",
-        "fallback_desc": "Google PageSpeed Insights web performance analyzer (Lighthouse v11+) auditing Mobile & Desktop...",
-        "fallback_lang": "HTML",
-        "palette": ("#4c150c", "#ea580c", "#fb923c"),
-    },
-    {
-        "name": "29-Game-zhs",
-        "fallback_desc": "29 (Twenty-Nine) Card Game — Material Design 3 PWA edition of the classic South Asian...",
-        "fallback_lang": "JavaScript",
-        "palette": ("#423b0c", "#eab308", "#fde047"),
-    },
-    {
-        "name": "aero-rader",
-        "fallback_desc": "AeroRadar — Real-time aviation search engine and live flight radar powered by Aviationstack...",
-        "fallback_lang": "JavaScript",
-        "palette": ("#423b0c", "#eab308", "#fde047"),
-    },
-]
+PALETTE_BY_LANG = {
+    "TypeScript": ("#102a4c", "#3b82f6", "#60a5fa"),
+    "HTML": ("#4c150c", "#ea580c", "#fb923c"),
+    "JavaScript": ("#423b0c", "#eab308", "#fde047"),
+    "PHP": ("#241d42", "#6366f1", "#a5b4fc"),
+    "CSS": ("#2e1842", "#9333ea", "#c084fc"),
+    "Python": ("#0f2d3c", "#0284c7", "#38bdf8"),
+}
+DEFAULT_PALETTE = ("#122e22", "#22c55e", "#4ade80")
 
 LANG_COLORS = {
     "TypeScript": "#3178c6",
@@ -218,6 +204,20 @@ def fetch_github_data() -> dict[str, Any]:
               nodes { stargazerCount }
             }
             pullRequests { totalCount }
+            pinnedItems(first: 6, types: REPOSITORY) {
+              nodes {
+                ... on Repository {
+                  name
+                  description
+                  url
+                  stargazerCount
+                  primaryLanguage {
+                    name
+                    color
+                  }
+                }
+              }
+            }
             contributionsCollection {
               totalCommitContributions
               restrictedContributionsCount
@@ -256,8 +256,59 @@ def fetch_github_data() -> dict[str, Any]:
                     streak = compute_best_streak(weeks)
                     if streak > 0:
                         data["best_streak"] = streak
+                    pinned_nodes = user_node.get("pinnedItems", {}).get("nodes", [])
+                    if pinned_nodes:
+                        data["pinned"] = [
+                            {
+                                "name": p["name"],
+                                "description": p.get("description") or "",
+                                "url": p["url"],
+                                "stars": int(p.get("stargazerCount", 0)),
+                                "language": (p.get("primaryLanguage") or {}).get("name") or "Code",
+                            }
+                            for p in pinned_nodes
+                            if p
+                        ]
         except Exception:
             pass
+
+    # 5. Fallback for pinned repos when running locally without GITHUB_TOKEN
+    if not data.get("pinned"):
+        try:
+            p_resp = requests.get(f"https://github.com/{USERNAME}", timeout=10)
+            if p_resp.ok:
+                names = re.findall(
+                    rf'href="/{re.escape(USERNAME)}/([^"/]+)"[^>]*>\s*<span class="repo"',
+                    p_resp.text,
+                )
+                pinned_list = []
+                for rname in names[:6]:
+                    info = data["repos"].get(rname, {})
+                    pinned_list.append(
+                        {
+                            "name": rname,
+                            "description": info.get("description") or f"GitHub repository {rname}",
+                            "url": f"https://github.com/{USERNAME}/{rname}",
+                            "stars": info.get("stars", 0),
+                            "language": info.get("language") or "Code",
+                        }
+                    )
+                if pinned_list:
+                    data["pinned"] = pinned_list
+        except Exception:
+            pass
+
+    if not data.get("pinned"):
+        data["pinned"] = [
+            {
+                "name": rname,
+                "description": info.get("description") or f"GitHub repository {rname}",
+                "url": f"https://github.com/{USERNAME}/{rname}",
+                "stars": info.get("stars", 0),
+                "language": info.get("language") or "Code",
+            }
+            for rname, info in list(data["repos"].items())[:4]
+        ]
 
     return data
 
@@ -538,14 +589,13 @@ def wrap_text(text: str, max_chars: int = 40, max_lines: int = 3) -> list[str]:
     return lines
 
 
-def render_project_card(spec: dict[str, Any], gh: dict[str, Any]) -> str:
+def render_project_card(repo: dict[str, Any]) -> str:
     """Render a 420x138 clickable pixel-art project card SVG."""
-    name = spec["name"]
-    repo_info = gh["repos"].get(name, {})
-    desc = repo_info.get("description") or spec["fallback_desc"]
-    stars = repo_info.get("stars", 0)
-    lang = repo_info.get("language") or spec["fallback_lang"]
-    bg_col, c1, c2 = spec["palette"]
+    name = repo["name"]
+    desc = repo.get("description") or f"GitHub repository {name}"
+    stars = repo.get("stars", 0)
+    lang = repo.get("language") or "Code"
+    bg_col, c1, c2 = PALETTE_BY_LANG.get(lang, DEFAULT_PALETTE)
     lang_col = LANG_COLORS.get(lang, "#39d353")
 
     # Deterministic 8x8 symmetric pixel identicon
@@ -584,6 +634,45 @@ def render_project_card(spec: dict[str, Any], gh: dict[str, Any]) -> str:
 </svg>'''
 
 
+def sync_readme_projects(pinned: list[dict[str, Any]]) -> None:
+    """Sync the 2-column pinned projects grid inside README.md."""
+    if not README_PATH.exists():
+        return
+    content = README_PATH.read_text(encoding="utf-8")
+    start_marker = "<!-- PINNED_PROJECTS_START -->"
+    end_marker = "<!-- PINNED_PROJECTS_END -->"
+    if start_marker not in content or end_marker not in content:
+        return
+
+    rows = []
+    for i in range(0, len(pinned), 2):
+        cells = []
+        for j in range(2):
+            if i + j < len(pinned):
+                idx = i + j + 1
+                repo = pinned[i + j]
+                cells.append(
+                    f'    <td width="50%">\n'
+                    f'      <a href="{esc(repo["url"])}">\n'
+                    f'        <img src="./assets/project-{idx}.svg" alt="{esc(repo["name"])}" width="100%" />\n'
+                    f'      </a>\n'
+                    f'    </td>'
+                )
+            else:
+                cells.append('    <td width="50%"></td>')
+        rows.append("  <tr>\n" + "\n".join(cells) + "\n  </tr>")
+
+    table_html = f"{start_marker}\n<table>\n" + "\n".join(rows) + f"\n</table>\n{end_marker}"
+    new_content = re.sub(
+        rf"{re.escape(start_marker)}.*?{re.escape(end_marker)}",
+        table_html,
+        content,
+        flags=re.DOTALL,
+    )
+    if new_content != content:
+        README_PATH.write_text(new_content, encoding="utf-8")
+
+
 def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     weather = fetch_dhaka_weather()
@@ -593,10 +682,15 @@ def main() -> None:
     (ASSETS_DIR / "about-card.svg").write_text(render_about_card(gh), encoding="utf-8")
     (ASSETS_DIR / "stats-bar.svg").write_text(render_stats_bar(gh), encoding="utf-8")
 
-    for idx, spec in enumerate(FEATURED_REPOS, start=1):
-        (ASSETS_DIR / f"project-{idx}.svg").write_text(render_project_card(spec, gh), encoding="utf-8")
+    pinned = gh.get("pinned", [])[:6]
+    for old_proj in ASSETS_DIR.glob("project-*.svg"):
+        old_proj.unlink()
 
-    print(f"Generated 7 pixel-art SVGs in {ASSETS_DIR}")
+    for idx, repo in enumerate(pinned, start=1):
+        (ASSETS_DIR / f"project-{idx}.svg").write_text(render_project_card(repo), encoding="utf-8")
+
+    sync_readme_projects(pinned)
+    print(f"Generated {3 + len(pinned)} pixel-art SVGs in {ASSETS_DIR} (pinned: {[r['name'] for r in pinned]})")
 
 
 if __name__ == "__main__":

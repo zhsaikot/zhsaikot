@@ -18,6 +18,7 @@
 
 ### `> PROJECTS`
 
+<!-- PINNED_PROJECTS_START -->
 <table>
   <tr>
     <td width="50%">
@@ -43,7 +44,20 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/zhsaikot/taskflowzhs">
+        <img src="./assets/project-5.svg" alt="taskflowzhs" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/zhsaikot/pixelshield">
+        <img src="./assets/project-6.svg" alt="pixelshield" width="100%" />
+      </a>
+    </td>
+  </tr>
 </table>
+<!-- PINNED_PROJECTS_END -->
 
 <br/>
 
