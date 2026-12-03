@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="100%" shape-rendering="crispEdges">
+  <!-- Background Wall -->
+  <rect width="860" height="276" fill="#131824" />
+  <rect x="0" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="24" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="48" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="72" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="96" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="120" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="144" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="168" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="192" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="216" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="240" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="264" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="288" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="312" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="336" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="360" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="384" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="408" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="432" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="456" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="480" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="504" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="528" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="552" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="576" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="600" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="624" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="648" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="672" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="696" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="720" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="744" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="768" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="792" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="816" y="0" width="12" height="276" fill="#171d2b" />
+  <rect x="840" y="0" width="12" height="276" fill="#171d2b" />
+
+  <!-- Wooden Floor -->
+  <rect x="0" y="276" width="860" height="84" fill="#2b1e16" />
+  <rect x="0" y="276" width="860" height="4" fill="#3d2b1f" />
+  <rect x="0" y="302" width="860" height="2" fill="#211710" />
+  <rect x="0" y="330" width="860" height="2" fill="#211710" />
+
+  <!-- Window -->
+  <rect x="34" y="34" width="180" height="148" fill="#3a281d" />
+  <rect x="42" y="42" width="164" height="132" fill="#63a4ff" />
+  <rect x="42" y="42" width="164" height="44" fill="#8ec5ff" opacity="0.45" />
+  <rect x="148" y="54" width="24" height="24" fill="#facc15" /><rect x="144" y="58" width="32" height="16" fill="#fde047" /><rect x="152" y="50" width="16" height="32" fill="#fde047" />
+  <!-- Window Crossbars & Sill -->
+  <rect x="121" y="42" width="6" height="132" fill="#1e2430" />
+  <rect x="42" y="105" width="164" height="6" fill="#1e2430" />
+  <rect x="26" y="182" width="196" height="10" fill="#523828" />
+
+  <!-- Nameplate -->
+  <rect x="242" y="26" width="356" height="42" fill="#f4ecd8" />
+  <rect x="242" y="26" width="356" height="3" fill="#c8bda2" />
+  <rect x="242" y="65" width="356" height="3" fill="#c8bda2" />
+  <text x="420" y="54" text-anchor="middle" fill="#1f1b16" font-family="monospace" font-weight="800" font-size="22" letter-spacing="3">MD. ZIAUL HASAN</text>
+
+  <!-- Wall Clock -->
+  <circle cx="708" cy="56" r="24" fill="#f4ecd8" />
+  <circle cx="708" cy="56" r="24" fill="none" stroke="#3a281d" stroke-width="4" />
+  <line x1="708" y1="56" x2="709" y2="46" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="718" y2="45" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
+  <rect x="706" y="54" width="4" height="4" fill="#ef4444" />
+
+  <!-- Bookshelves -->
+  <rect x="624" y="126" width="168" height="8" fill="#5c3e2b" />
+  <rect x="624" y="186" width="168" height="8" fill="#5c3e2b" />
+  <rect x="636" y="96" width="12" height="30" fill="#3178c6" />
+  <rect x="638" y="100" width="8" height="2" fill="#0d1117" opacity="0.35" />
+  <rect x="651" y="100" width="12" height="26" fill="#f1e05a" />
+  <rect x="653" y="104" width="8" height="2" fill="#0d1117" opacity="0.35" />
+  <rect x="666" y="94" width="12" height="32" fill="#e34c26" />
+  <rect x="668" y="98" width="8" height="2" fill="#0d1117" opacity="0.35" />
+  <rect x="681" y="98" width="12" height="28" fill="#4F5D95" />
+  <rect x="683" y="102" width="8" height="2" fill="#0d1117" opacity="0.35" />
+  <rect x="696" y="96" width="12" height="30" fill="#563d7c" />
+  <rect x="698" y="100" width="8" height="2" fill="#0d1117" opacity="0.35" />
+
+  <!-- Desk Lamp (Left) -->
+  <rect x="268" y="124" width="38" height="24" fill="#d97706" />
+  <rect x="284" y="148" width="6" height="58" fill="#475569" />
+  <rect x="272" y="200" width="30" height="6" fill="#334155" />
+
+  <!-- Monitor -->
+  <rect x="330" y="88" width="212" height="114" fill="#334155" />
+  <rect x="336" y="94" width="200" height="100" fill="#0d1117" />
+  <rect x="422" y="202" width="28" height="12" fill="#475569" />
+  <rect x="404" y="210" width="64" height="6" fill="#64748b" />
+  <!-- Terminal Prompt & Commits -->
+  <text x="342" y="108" fill="#39d353" font-family="monospace" font-weight="700" font-size="10">$ git log --oneline</text>
+  <text x="342" y="122" fill="#93c5fd" font-family="monospace" font-size="10">SaveVid: Improve engine auto-fall…</text>
+  <text x="342" y="136" fill="#93c5fd" font-family="monospace" font-size="10">SaveVid: Add full PWA support, sh…</text>
+  <text x="342" y="150" fill="#93c5fd" font-family="monospace" font-size="10">SaveVid: Redesign SaveVid UI matc…</text>
+  <text x="342" y="164" fill="#93c5fd" font-family="monospace" font-size="10">portfoliozhs: Add dedicated /serv…</text>
+  <text x="342" y="178" fill="#93c5fd" font-family="monospace" font-size="10">portfoliozhs: Implement global he…</text>
+
+  <!-- Desk -->
+  <rect x="262" y="216" width="336" height="14" fill="#6d4c37" />
+  <rect x="276" y="230" width="14" height="52" fill="#4f3626" />
+  <rect x="570" y="230" width="14" height="52" fill="#4f3626" />
+
+  <!-- Coffee Mug -->
+  <rect x="528" y="198" width="16" height="18" fill="#e2e8f0" />
+  <rect x="544" y="202" width="5" height="10" fill="#cbd5e1" />
+  <rect x="532" y="188" width="3" height="6" fill="#94a3b8" opacity="0.6" />
+  <rect x="538" y="184" width="3" height="8" fill="#94a3b8" opacity="0.5" />
+
+  <!-- Office Chair -->
+  <rect x="394" y="224" width="44" height="44" fill="#334155" />
+  <rect x="412" y="268" width="8" height="18" fill="#1e293b" />
+  <rect x="398" y="286" width="36" height="6" fill="#1e293b" />
+
+  <!-- Plant on Floor Left -->
+  <rect x="164" y="250" width="32" height="32" fill="#9a4e2a" />
+  <rect x="160" y="244" width="40" height="8" fill="#b45d34" />
+  <rect x="177" y="208" width="6" height="36" fill="#22c55e" />
+  <rect x="156" y="216" width="22" height="10" fill="#4ade80" />
+  <rect x="182" y="224" width="22" height="10" fill="#16a34a" />
+  <rect x="166" y="200" width="26" height="10" fill="#4ade80" />
+
+  <!-- Sleeping Orange Cat -->
+  <rect x="652" y="264" width="48" height="18" fill="#f59e0b" />
+  <rect x="692" y="256" width="16" height="18" fill="#fbbf24" />
+  <rect x="694" y="252" width="4" height="4" fill="#fbbf24" />
+  <rect x="702" y="252" width="4" height="4" fill="#fbbf24" />
+  <rect x="634" y="274" width="20" height="6" fill="#d97706" />
+
+  <!-- Signature -->
+  <text x="844" y="348" text-anchor="end" fill="#64748b" font-family="monospace" font-size="10">zhsaikot.live</text>
+</svg>

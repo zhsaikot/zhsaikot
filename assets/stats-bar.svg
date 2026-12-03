@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 86" width="100%">
+  <rect x="1" y="1" width="858" height="84" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <text x="40" y="44" fill="#ffffff" font-family="monospace" font-weight="800" font-size="26">568</text><text x="40" y="66" fill="#8b949e" font-family="monospace" font-size="11" letter-spacing="1">COMMITS</text>
+  <text x="250" y="44" fill="#ffffff" font-family="monospace" font-weight="800" font-size="26">71</text><text x="250" y="66" fill="#8b949e" font-family="monospace" font-size="11" letter-spacing="1">PULL REQS</text>
+  <text x="460" y="44" fill="#ffffff" font-family="monospace" font-weight="800" font-size="26">1</text><text x="460" y="66" fill="#8b949e" font-family="monospace" font-size="11" letter-spacing="1">STARS</text>
+  <text x="660" y="44" fill="#ffffff" font-family="monospace" font-weight="800" font-size="26">7D</text><text x="660" y="66" fill="#8b949e" font-family="monospace" font-size="11" letter-spacing="1">BEST STREAK</text>
+</svg>

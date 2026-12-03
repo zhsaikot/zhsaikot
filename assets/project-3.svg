@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 138" width="100%" shape-rendering="crispEdges">
+  <rect x="1" y="1" width="418" height="136" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <rect x="20" y="22" width="96" height="96" rx="6" fill="#423b0c" />
+  <rect x="58" y="30" width="10" height="10" fill="#eab308" />
+  <rect x="68" y="30" width="10" height="10" fill="#eab308" />
+  <rect x="28" y="40" width="10" height="10" fill="#eab308" />
+  <rect x="98" y="40" width="10" height="10" fill="#eab308" />
+  <rect x="38" y="40" width="10" height="10" fill="#fde047" />
+  <rect x="88" y="40" width="10" height="10" fill="#fde047" />
+  <rect x="58" y="50" width="10" height="10" fill="#eab308" />
+  <rect x="68" y="50" width="10" height="10" fill="#eab308" />
+  <rect x="38" y="60" width="10" height="10" fill="#fde047" />
+  <rect x="88" y="60" width="10" height="10" fill="#fde047" />
+  <rect x="48" y="70" width="10" height="10" fill="#fde047" />
+  <rect x="78" y="70" width="10" height="10" fill="#fde047" />
+  <rect x="28" y="80" width="10" height="10" fill="#eab308" />
+  <rect x="98" y="80" width="10" height="10" fill="#eab308" />
+  <rect x="38" y="90" width="10" height="10" fill="#eab308" />
+  <rect x="88" y="90" width="10" height="10" fill="#eab308" />
+  <rect x="48" y="90" width="10" height="10" fill="#fde047" />
+  <rect x="78" y="90" width="10" height="10" fill="#fde047" />
+  <rect x="28" y="100" width="10" height="10" fill="#eab308" />
+  <rect x="98" y="100" width="10" height="10" fill="#eab308" />
+  <rect x="38" y="100" width="10" height="10" fill="#fde047" />
+  <rect x="88" y="100" width="10" height="10" fill="#fde047" />
+  <rect x="48" y="100" width="10" height="10" fill="#eab308" />
+  <rect x="78" y="100" width="10" height="10" fill="#eab308" />
+  <rect x="58" y="100" width="10" height="10" fill="#fde047" />
+  <rect x="68" y="100" width="10" height="10" fill="#fde047" />
+  <text x="136" y="34" fill="#ffffff" font-family="monospace" font-weight="700" font-size="14">29-Game-zhs</text>
+  <text x="136" y="52" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">29 (Twenty-Nine) Card Game — Material</text>
+  <text x="136" y="67" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">Design 3 PWA edition of the classic</text>
+  <text x="136" y="82" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">South Asian...</text>
+  <text x="136" y="116" fill="#39d353" font-family="monospace" font-size="12">★ 0</text>
+  <rect x="312" y="106" width="10" height="10" rx="2" fill="#f1e05a" />
+  <text x="328" y="115" fill="#c9d1d9" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">JavaScript</text>
+</svg>
