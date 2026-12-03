@@ -2,7 +2,7 @@ name: Update Pixel Profile README
 
 on:
   schedule:
-    - cron: "0 18 * * *" # 12:00 AM Bangladesh Time (UTC+6)
+    - cron: "0 * * * *" # Every hour (keeps Dhaka weather, clock & commits live)
   workflow_dispatch:
   push:
     branches:
