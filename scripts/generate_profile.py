@@ -171,25 +171,40 @@ def fetch_github_data() -> dict[str, Any]:
     except Exception:
         pass
 
-    # 3. REST: Recent push events for commit messages
+    # 3. REST: Latest real commits from recently pushed repositories
     try:
-        e_resp = requests.get(
-            f"https://api.github.com/users/{USERNAME}/events/public",
-            params={"per_page": 30},
+        pushed_resp = requests.get(
+            f"https://api.github.com/users/{USERNAME}/repos",
+            params={"per_page": 8, "sort": "pushed"},
             headers=headers,
             timeout=10,
         )
-        if e_resp.ok:
+        if pushed_resp.ok:
             commits_found: list[str] = []
-            for ev in e_resp.json():
-                if ev.get("type") == "PushEvent":
-                    repo_short = ev.get("repo", {}).get("name", "").split("/")[-1]
-                    for c in ev.get("payload", {}).get("commits", []):
-                        msg = (c.get("message") or "").splitlines()[0].strip()
-                        if msg:
-                            commits_found.append(f"{repo_short}: {msg}")
+            for repo in pushed_resp.json():
+                full_name = repo.get("full_name", "")
+                repo_short = repo.get("name", "")
+                if not full_name:
+                    continue
+                c_resp = requests.get(
+                    f"https://api.github.com/repos/{full_name}/commits",
+                    params={"per_page": 3},
+                    headers=headers,
+                    timeout=10,
+                )
+                if not c_resp.ok:
+                    continue
+                for c_item in c_resp.json():
+                    author_name = (c_item.get("commit", {}).get("author", {}) or {}).get("name", "")
+                    msg = (c_item.get("commit", {}).get("message") or "").splitlines()[0].strip()
+                    if not msg or "github-actions[bot]" in author_name or msg.startswith("chore: update pixel profile"):
+                        continue
+                    commits_found.append(f"{repo_short}: {msg}")
+                    break
+                if len(commits_found) >= 5:
+                    break
             if commits_found:
-                data["recent_commits"] = commits_found[:6]
+                data["recent_commits"] = commits_found[:5]
     except Exception:
         pass
 
