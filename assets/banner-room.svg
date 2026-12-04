@@ -63,8 +63,8 @@
   <!-- Wall Clock -->
   <circle cx="708" cy="56" r="24" fill="#f4ecd8" />
   <circle cx="708" cy="56" r="24" fill="none" stroke="#3a281d" stroke-width="4" />
-  <line x1="708" y1="56" x2="717" y2="52" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
-  <line x1="708" y1="56" x2="723" y2="58" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="698" y2="54" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="718" y2="67" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
   <rect x="706" y="54" width="4" height="4" fill="#ef4444" />
 
   <!-- Bookshelves -->
@@ -93,9 +93,9 @@
   <rect x="404" y="210" width="64" height="6" fill="#64748b" />
   <!-- Terminal Prompt & Commits -->
   <text x="342" y="108" fill="#39d353" font-family="monospace" font-weight="700" font-size="10">$ git log --oneline</text>
-  <text x="342" y="122" fill="#93c5fd" font-family="monospace" font-size="10">zhsaikot: fix: fetch latest real …</text>
-  <text x="342" y="136" fill="#93c5fd" font-family="monospace" font-size="10">portfoliozhs: Fix WCAG AA contras…</text>
-  <text x="342" y="150" fill="#93c5fd" font-family="monospace" font-size="10">SaveVid: Add QR code phone connec…</text>
+  <text x="342" y="122" fill="#93c5fd" font-family="monospace" font-size="10">zhsaikot: chore: move hourly cron…</text>
+  <text x="342" y="136" fill="#93c5fd" font-family="monospace" font-size="10">SaveVid: Log cloudflared errors c…</text>
+  <text x="342" y="150" fill="#93c5fd" font-family="monospace" font-size="10">portfoliozhs: Fix WCAG AA contras…</text>
   <text x="342" y="164" fill="#93c5fd" font-family="monospace" font-size="10">calculator-hub: feat(converter): …</text>
   <text x="342" y="178" fill="#93c5fd" font-family="monospace" font-size="10">AI-skills-zhs: Add bd-business-gr…</text>
 
