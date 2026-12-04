@@ -2,7 +2,7 @@ name: Update Pixel Profile README
 
 on:
   schedule:
-    - cron: "0 * * * *" # Every hour (keeps Dhaka weather, clock & commits live)
+    - cron: "23 * * * *" # Every hour at :23 (avoids :00 GitHub Actions congestion)
   workflow_dispatch:
   push:
     branches:
