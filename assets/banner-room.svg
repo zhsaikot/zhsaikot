@@ -46,9 +46,9 @@
 
   <!-- Window -->
   <rect x="34" y="34" width="180" height="148" fill="#3a281d" />
-  <rect x="42" y="42" width="164" height="132" fill="#63a4ff" />
-  <rect x="42" y="42" width="164" height="44" fill="#8ec5ff" opacity="0.45" />
-  <rect x="148" y="54" width="24" height="24" fill="#facc15" /><rect x="144" y="58" width="32" height="16" fill="#fde047" /><rect x="152" y="50" width="16" height="32" fill="#fde047" />
+  <rect x="42" y="42" width="164" height="132" fill="#0c1424" />
+  <rect x="42" y="42" width="164" height="44" fill="#152238" opacity="0.45" />
+  <rect x="152" y="56" width="16" height="16" fill="#fef08a" /><rect x="158" y="56" width="10" height="10" fill="#0c1424" /><rect x="56" y="58" width="4" height="4" fill="#e2e8f0" /><rect x="92" y="72" width="4" height="4" fill="#cbd5e1" /><rect x="140" y="92" width="4" height="4" fill="#e2e8f0" /><rect x="64" y="132" width="4" height="4" fill="#94a3b8" />
   <!-- Window Crossbars & Sill -->
   <rect x="121" y="42" width="6" height="132" fill="#1e2430" />
   <rect x="42" y="105" width="164" height="6" fill="#1e2430" />
@@ -63,8 +63,8 @@
   <!-- Wall Clock -->
   <circle cx="708" cy="56" r="24" fill="#f4ecd8" />
   <circle cx="708" cy="56" r="24" fill="none" stroke="#3a281d" stroke-width="4" />
-  <line x1="708" y1="56" x2="699" y2="52" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
-  <line x1="708" y1="56" x2="694" y2="61" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="701" y2="63" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="705" y2="71" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
   <rect x="706" y="54" width="4" height="4" fill="#ef4444" />
 
   <!-- Bookshelves -->
