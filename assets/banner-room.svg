@@ -63,8 +63,8 @@
   <!-- Wall Clock -->
   <circle cx="708" cy="56" r="24" fill="#f4ecd8" />
   <circle cx="708" cy="56" r="24" fill="none" stroke="#3a281d" stroke-width="4" />
-  <line x1="708" y1="56" x2="706" y2="66" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
-  <line x1="708" y1="56" x2="721" y2="64" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="718" y2="55" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="693" y2="54" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
   <rect x="706" y="54" width="4" height="4" fill="#ef4444" />
 
   <!-- Bookshelves -->
