@@ -48,14 +48,8 @@
   <rect x="34" y="34" width="180" height="148" fill="#3a281d" />
   <rect x="42" y="42" width="164" height="132" fill="#3b4d63" />
   <rect x="42" y="42" width="164" height="44" fill="#52667a" opacity="0.45" />
+  <rect x="148" y="54" width="24" height="24" fill="#facc15" /><rect x="144" y="58" width="32" height="16" fill="#fde047" /><rect x="152" y="50" width="16" height="32" fill="#fde047" />
   <rect x="48" y="78" width="44" height="12" fill="#94a3b8" /><rect x="56" y="70" width="28" height="8" fill="#94a3b8" /><rect x="120" y="96" width="40" height="10" fill="#94a3b8" /><rect x="128" y="90" width="24" height="6" fill="#94a3b8" />
-  <rect x="54" y="102" width="3" height="10" fill="#60a5fa" />
-  <rect x="74" y="124" width="3" height="10" fill="#60a5fa" />
-  <rect x="104" y="108" width="3" height="10" fill="#60a5fa" />
-  <rect x="132" y="122" width="3" height="10" fill="#60a5fa" />
-  <rect x="162" y="114" width="3" height="10" fill="#60a5fa" />
-  <rect x="88" y="146" width="3" height="10" fill="#60a5fa" />
-  <rect x="146" y="148" width="3" height="10" fill="#60a5fa" />
   <!-- Window Crossbars & Sill -->
   <rect x="121" y="42" width="6" height="132" fill="#1e2430" />
   <rect x="42" y="105" width="164" height="6" fill="#1e2430" />
@@ -70,8 +64,8 @@
   <!-- Wall Clock -->
   <circle cx="708" cy="56" r="24" fill="#f4ecd8" />
   <circle cx="708" cy="56" r="24" fill="none" stroke="#3a281d" stroke-width="4" />
-  <line x1="708" y1="56" x2="716" y2="61" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
-  <line x1="708" y1="56" x2="717" y2="44" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="699" y2="61" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="711" y2="41" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
   <rect x="706" y="54" width="4" height="4" fill="#ef4444" />
 
   <!-- Bookshelves -->
@@ -79,13 +73,13 @@
   <rect x="624" y="186" width="168" height="8" fill="#5c3e2b" />
   <rect x="636" y="96" width="12" height="30" fill="#e34c26" />
   <rect x="638" y="100" width="8" height="2" fill="#0d1117" opacity="0.35" />
-  <rect x="651" y="100" width="12" height="26" fill="#3178c6" />
+  <rect x="651" y="100" width="12" height="26" fill="#f1e05a" />
   <rect x="653" y="104" width="8" height="2" fill="#0d1117" opacity="0.35" />
-  <rect x="666" y="94" width="12" height="32" fill="#f1e05a" />
+  <rect x="666" y="94" width="12" height="32" fill="#3178c6" />
   <rect x="668" y="98" width="8" height="2" fill="#0d1117" opacity="0.35" />
   <rect x="681" y="98" width="12" height="28" fill="#563d7c" />
   <rect x="683" y="102" width="8" height="2" fill="#0d1117" opacity="0.35" />
-  <rect x="696" y="96" width="12" height="30" fill="#4F5D95" />
+  <rect x="696" y="96" width="12" height="30" fill="#39d353" />
   <rect x="698" y="100" width="8" height="2" fill="#0d1117" opacity="0.35" />
 
   <!-- Desk Lamp (Left) -->
@@ -100,9 +94,9 @@
   <rect x="404" y="210" width="64" height="6" fill="#64748b" />
   <!-- Terminal Prompt & Commits -->
   <text x="342" y="108" fill="#39d353" font-family="monospace" font-weight="700" font-size="10">$ git log --oneline</text>
-  <text x="342" y="122" fill="#93c5fd" font-family="monospace" font-size="10">pingcommerce-for-whatsapp: fix: a…</text>
-  <text x="342" y="136" fill="#93c5fd" font-family="monospace" font-size="10">FamilyHub: style: add sleek theme…</text>
-  <text x="342" y="150" fill="#93c5fd" font-family="monospace" font-size="10">portfoliozhs: Update ZHS Site Aud…</text>
+  <text x="342" y="122" fill="#93c5fd" font-family="monospace" font-size="10">portfoliozhs: Fix accessibility t…</text>
+  <text x="342" y="136" fill="#93c5fd" font-family="monospace" font-size="10">pingcommerce-for-whatsapp: feat: …</text>
+  <text x="342" y="150" fill="#93c5fd" font-family="monospace" font-size="10">FamilyHub: style: add sleek theme…</text>
   <text x="342" y="164" fill="#93c5fd" font-family="monospace" font-size="10">SaveVid: Log cloudflared errors c…</text>
   <text x="342" y="178" fill="#93c5fd" font-family="monospace" font-size="10">calculator-hub: feat(converter): …</text>
 
