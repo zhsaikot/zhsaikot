@@ -214,7 +214,7 @@ def fetch_github_data() -> dict[str, Any]:
         query($login: String!) {
           user(login: $login) {
             followers { totalCount }
-            repositories(privacy: PUBLIC, ownerAffiliations: OWNER) {
+            repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER) {
               totalCount
               nodes { stargazerCount }
             }
@@ -255,7 +255,10 @@ def fetch_github_data() -> dict[str, Any]:
                 timeout=15,
             )
             if g_resp.ok:
-                user_node = g_resp.json().get("data", {}).get("user")
+                g_json = g_resp.json()
+                if g_json.get("errors"):
+                    print("GraphQL errors:", g_json["errors"])
+                user_node = (g_json.get("data") or {}).get("user")
                 if user_node:
                     cc = user_node["contributionsCollection"]
                     data["commits"] = int(cc["totalCommitContributions"]) + int(
