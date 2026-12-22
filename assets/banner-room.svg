@@ -63,8 +63,8 @@
   <!-- Wall Clock -->
   <circle cx="708" cy="56" r="24" fill="#f4ecd8" />
   <circle cx="708" cy="56" r="24" fill="none" stroke="#3a281d" stroke-width="4" />
-  <line x1="708" y1="56" x2="718" y2="57" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
-  <line x1="708" y1="56" x2="723" y2="56" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="713" y2="64" stroke="#1f1b16" stroke-width="3" stroke-linecap="square" />
+  <line x1="708" y1="56" x2="700" y2="43" stroke="#1f1b16" stroke-width="2" stroke-linecap="square" />
   <rect x="706" y="54" width="4" height="4" fill="#ef4444" />
 
   <!-- Bookshelves -->
@@ -78,7 +78,7 @@
   <rect x="668" y="98" width="8" height="2" fill="#0d1117" opacity="0.35" />
   <rect x="681" y="98" width="12" height="28" fill="#563d7c" />
   <rect x="683" y="102" width="8" height="2" fill="#0d1117" opacity="0.35" />
-  <rect x="696" y="96" width="12" height="30" fill="#4F5D95" />
+  <rect x="696" y="96" width="12" height="30" fill="#3572A5" />
   <rect x="698" y="100" width="8" height="2" fill="#0d1117" opacity="0.35" />
 
   <!-- Desk Lamp (Left) -->
@@ -93,11 +93,11 @@
   <rect x="404" y="210" width="64" height="6" fill="#64748b" />
   <!-- Terminal Prompt & Commits -->
   <text x="342" y="108" fill="#39d353" font-family="monospace" font-weight="700" font-size="10">$ git log --oneline</text>
-  <text x="342" y="122" fill="#93c5fd" font-family="monospace" font-size="10">portfoliozhs: Merge branch &#x27;ui-up…</text>
-  <text x="342" y="136" fill="#93c5fd" font-family="monospace" font-size="10">ridoy-s-collection: Show 2 produc…</text>
-  <text x="342" y="150" fill="#93c5fd" font-family="monospace" font-size="10">pixelshield: style(ui): complete …</text>
-  <text x="342" y="164" fill="#93c5fd" font-family="monospace" font-size="10">ana-gheer-mash: Add Mega Menu Hea…</text>
-  <text x="342" y="178" fill="#93c5fd" font-family="monospace" font-size="10">pingcommerce-for-whatsapp: Displa…</text>
+  <text x="342" y="122" fill="#93c5fd" font-family="monospace" font-size="10">AI-skills-zhs: feat: release v1.1…</text>
+  <text x="342" y="136" fill="#93c5fd" font-family="monospace" font-size="10">portfoliozhs: Merge branch &#x27;ui-up…</text>
+  <text x="342" y="150" fill="#93c5fd" font-family="monospace" font-size="10">ridoy-s-collection: Show 2 produc…</text>
+  <text x="342" y="164" fill="#93c5fd" font-family="monospace" font-size="10">pixelshield: style(ui): complete …</text>
+  <text x="342" y="178" fill="#93c5fd" font-family="monospace" font-size="10">ana-gheer-mash: Add Mega Menu Hea…</text>
 
   <!-- Desk -->
   <rect x="262" y="216" width="336" height="14" fill="#6d4c37" />
